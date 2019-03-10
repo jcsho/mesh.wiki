@@ -12,7 +12,7 @@ ID | Name | Primary Actor
 
 ## Use Case Model Diagram
 
-![](https://drive.google.com/file/d/1PTZEZPrvGQNRL5aF1b1oL2NCnTUUnJxk/view?usp=sharing)
+![Mesh Use Case Model Diagram](https://drive.google.com/uc?export=view&id=1PTZEZPrvGQNRL5aF1b1oL2NCnTUUnJxk)
 
 ## Use Cases
 
