@@ -10,4 +10,4 @@ In Mesh, users are able to rapidly make decisions on branching designs through v
 
 [Software Requirements Specification](https://github.com/justinhodev/mesh/wiki/Software-Requirements-Specification)
 
-[Architecture & Design]()
+[Architecture & Design](https://github.com/justinhodev/mesh/wiki/System-Architecture)
