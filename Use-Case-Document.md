@@ -1,5 +1,3 @@
-[What is a use case?](https://www.geeksforgeeks.org/designing-use-cases-for-a-project/)
-
 ## Use Case Index
 
 ID | Name | Primary Actor
