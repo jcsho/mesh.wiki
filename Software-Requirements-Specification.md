@@ -12,6 +12,6 @@ The purpose of this desktop prototyping application is to retain traditional (no
 
 ## Table of Contents
 
-[Domain Analysis]()
+[Domain Analysis](https://github.com/justinhodev/mesh/wiki/Domain-Analysis)
 
-[Use Case Document]()
+[Use Case Document](https://github.com/justinhodev/mesh/wiki/Use-Case-Document)
