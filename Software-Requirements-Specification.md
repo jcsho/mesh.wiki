@@ -10,8 +10,10 @@ This project is a proof of concept for an upper division university course meant
 
 The purpose of this desktop prototyping application is to retain traditional (non-digital) design iteration methods in the digital medium. A tool is meant to aid its users, and the following document will identify and propose potential solutions for issues in the web design domain. The system will be able to be installed to a local system and fully function as an alternative to popular prototyping / website builder tools.
 
-## Table of Contents
+### Domain Analysis
 
-[Domain Analysis](https://github.com/justinhodev/mesh/wiki/Domain-Analysis)
+see [Domain Analysis](https://github.com/justinhodev/mesh/wiki/Domain-Analysis)
 
-[Use Case Document](https://github.com/justinhodev/mesh/wiki/Use-Case-Document)
+### Use Case
+
+see [Use Case Document](https://github.com/justinhodev/mesh/wiki/Use-Case-Document)
